@@ -12,7 +12,7 @@ A short whiteboard-animation tutorial on one of the biggest conceptual shifts in
 4. **How CNNs learn.** Layers of learnable filters refined by backpropagation and a loss function, building from edges to complex patterns.
 5. **A hybrid approach.** Research that combines frozen Gabor filters with CNN architectures to improve low-level feature extraction and build in biological priors.
 
-Script: [`script.md`](script.md) · Illustrations: [`illustrations/`](illustrations/)
+**Video:** [Classical Filters to CNNs on YouTube](https://youtu.be/0IIiirhxZrE) · Script: [`script.md`](script.md) · Illustrations: [`illustrations/`](illustrations/)
 
 | | |
 |---|---|
