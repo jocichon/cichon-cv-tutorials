@@ -1,11 +1,11 @@
 # Computer Vision Tutorials
 
-Teaching materials by Jo Cichon that explain core computer vision ideas to learners: short videos, slides, scripts, and interactive tools.
+Teaching materials by Jo Cichon that explain core computer vision ideas to learners: short videos, slides, illustrations, and interactive tools.
 
 | Tutorial | What's inside |
 |----------|---------------|
-| [**Understanding Median Filters for Salt-and-Pepper Noise Removal**](median-filter/) | A [teaching video](https://youtu.be/Ie1TU3EFY7A), slides, a demo script, an **interactive web tool** for exploring how filters compute pixel values, and a Python program that compares mean and median filtering on real photos |
-| [**From Classical Filters to Convolutional Neural Networks**](classical-filters-to-cnns/) | A [whiteboard-animation video](https://youtu.be/0IIiirhxZrE) tracing the path from hand-crafted filters, through Gabor filters and the visual cortex, to learned CNN features; script and illustrations |
+| [**Understanding Median Filters for Salt-and-Pepper Noise Removal**](median-filter/) | A [teaching video](https://youtu.be/Ie1TU3EFY7A), slides, an **interactive web tool** for exploring how filters compute pixel values, and a Python program that compares mean and median filtering on real photos |
+| [**From Classical Filters to Convolutional Neural Networks**](classical-filters-to-cnns/) | A [whiteboard-animation video](https://youtu.be/0IIiirhxZrE) tracing the path from hand-crafted filters, through Gabor filters and the visual cortex, to learned CNN features, with illustrations |
 
 ## Try the interactive tool
 
@@ -21,8 +21,7 @@ cichon-cv-tutorials/
 ├── median-filter/
 │   ├── interactive-filter-tool/     Pixel calculator and filter demo (HTML/CSS/JS)
 │   ├── noise-applicator/            Python + OpenCV noise and filter comparison
-│   └── docs/                        Slides (PDF) and demo script
+│   └── docs/                        Slides (PDF)
 └── classical-filters-to-cnns/
-    ├── script.md                    Narration script
     └── illustrations/               Diagrams used in the video
 ```

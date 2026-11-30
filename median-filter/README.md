@@ -13,7 +13,7 @@ A tutorial on the median filter and why it is so effective against salt-and-pepp
 - When the median filter is most effective, and where it is limited
 - How the median filter preserves edges
 
-**Video:** [Median Filters on YouTube](https://youtu.be/Ie1TU3EFY7A) · Slides: [`docs/Median_Filter_Slides.pdf`](docs/Median_Filter_Slides.pdf) · Demo narration: [`docs/demo-script.md`](docs/demo-script.md)
+**Video:** [Median Filters on YouTube](https://youtu.be/Ie1TU3EFY7A) · Slides: [`docs/Median_Filter_Slides.pdf`](docs/Median_Filter_Slides.pdf)
 
 ## Interactive filter tool
 
