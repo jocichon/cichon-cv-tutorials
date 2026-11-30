@@ -1,0 +1,21 @@
+# .gitignore — Computer Vision Tutorials
+# Keeps Python caches, IDE settings, and large media out of the repo.
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large media (videos are hosted on YouTube)
+*.mp4
+*.mov
+*.pptx

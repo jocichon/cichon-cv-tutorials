@@ -1,0 +1,154 @@
+<!--
+Project: Median Filter Tutorial
+File: interactive-filter-tool/index.html
+
+Purpose: Interactive teaching tool with two parts: a pixel calculator that
+    shows step by step how mean, Gaussian, Sobel, and median filters compute
+    a new value for a pixel neighborhood, and a filter demo that adds salt-and-
+    pepper noise to a pixel grid so learners can compare filters.
+
+Author: Jo Cichon
+-->
+<!doctype html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Interactive Image Filtering Demo</title>
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/styles.css">
+
+<!-- Scripts (deferred so HTML loads first) -->
+<script src="js/pixel-calculator.js" defer></script>
+<script src="js/filter-demo.js" defer></script>
+<script src="js/main.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Interactive Image Filtering</h1>
+  <p>Explore how common filters modify pixel values and images.</p>
+</header>
+
+<!-- PIXEL CALCULATOR -->
+<section class="section">
+
+  <h2>Pixel Calculator</h2>
+  <p class="hint">
+  Experiment with a small neighborhood to see exactly how different filters compute a new pixel value.
+  </p>
+
+  <div class="card">
+
+    <div class="controls">
+      <button onclick="randomize()">Randomize</button>
+
+      <select id="filter">
+      <option value="mean">Mean</option>
+      <option value="gauss">Gaussian</option>
+      <option value="sobelx">Sobel X</option>
+      <option value="sobely">Sobel Y</option>
+      <option value="median">Median</option>
+      </select>
+
+      <select id="size">
+      <option value="3">3×3 neighborhood</option>
+      <option value="5">5×5 neighborhood</option>
+      </select>
+
+      <button onclick="applyFilter()">Apply Filter</button>
+
+    </div>
+
+    <div class="matrixRow">
+
+      <div>
+      <h3>Original</h3>
+      <div id="inputGrid" class="grid"></div>
+      </div>
+
+      <div>
+      <h3>Filtered</h3>
+      <div id="outputMatrix" class="grid"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="card" id="mathCard" style="display:none">
+    <h3>Center Pixel Calculation</h3>
+    <div class="math" id="mathExplanation"></div>
+  </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- FILTER DEMONSTRATION TOOL -->
+<!-- ================================= -->
+
+<section class="section">
+
+  <h2>Filter Demonstration Tool</h2>
+
+  <p class="hint">
+  Apply filters to a larger grid to see how they smooth noise or detect edges.
+  </p>
+
+  <div class="card">
+
+    <div class="controls">
+      <button id="noise">Salt & Pepper</button>
+
+      <select id="filterSelect">
+      <option value="mean">Mean</option>
+      <option value="gauss">Gaussian</option>
+      <option value="sobelx">Sobel X</option>
+      <option value="sobely">Sobel Y</option>
+      <option value="median">Median</option>
+      </select>
+
+      <select id="kSize">
+      <option value="3">3x3 kernel</option>
+      <option value="5">5x5 kernel</option>
+      </select>
+
+      <button id="reset">Reset</button>
+      
+      <button id="applyFilter">Apply Filter</button>
+
+    </div>
+
+    <div id="filterMessage" class="hint"></div>
+
+  </div>
+
+  <div class="card">
+
+    <div class="grids">
+
+      <div class="gridWrap">
+      <div class="gridTitle">Input Image</div>
+      <div id="gridIn" class="grid"></div>
+      </div>
+
+      <div class="gridWrap">
+      <div class="gridTitle">Filtered Output</div>
+      <div id="gridOut" class="grid"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

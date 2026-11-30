@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!--
+  File:        index.html
+  Project:     Computer Vision Tutorials
+  Author:      Jo Cichon
+  Description: GitHub Pages landing page linking to the interactive median
+               filter tool and to both tutorials' materials.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computer Vision Tutorials · Jo Cichon</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f7f5f0; color: #2b2b2b; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+    h1 { margin: 0 0 8px; }
+    .lede { color: #555; margin: 0 0 32px; }
+    .card { background: #fff; border: 1px solid #e3ded3; border-radius: 14px; padding: 20px 22px; margin-bottom: 18px; }
+    .card h2 { margin: 0 0 6px; font-size: 1.2rem; }
+    .card p { margin: 0 0 12px; color: #444; }
+    .links a { display: inline-block; margin: 4px 10px 4px 0; padding: 8px 14px; border-radius: 999px; background: #2f5d62; color: #fff; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .links a.secondary { background: #e9e4d8; color: #2b2b2b; }
+    a:focus-visible { outline: 3px solid #d98e04; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Computer Vision Tutorials</h1>
+    <p class="lede">Teaching materials by Jo Cichon: short videos, slides, scripts, and interactive tools.</p>
+
+    <section class="card">
+      <h2>Understanding Median Filters for Salt-and-Pepper Noise Removal</h2>
+      <p>How the median filter works and why it removes impulse noise while preserving edges, with an interactive pixel calculator and filter demo.</p>
+      <div class="links">
+        <a href="median-filter/interactive-filter-tool/">Open the interactive tool</a>
+        <a class="secondary" href="https://youtu.be/Ie1TU3EFY7A">Watch the video</a>
+        <a class="secondary" href="median-filter/docs/Median_Filter_Slides.pdf">Slides (PDF)</a>
+        <a class="secondary" href="https://github.com/jocichon/cichon-cv-tutorials/tree/main/median-filter">Materials on GitHub</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>From Classical Filters to Convolutional Neural Networks</h2>
+      <p>From hand-crafted filters, through Gabor filters and the visual cortex, to how CNNs learn their own features.</p>
+      <div class="links">
+        <a class="secondary" href="https://github.com/jocichon/cichon-cv-tutorials/tree/main/classical-filters-to-cnns">Script and illustrations on GitHub</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
